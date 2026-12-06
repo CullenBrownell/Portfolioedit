@@ -1,0 +1,95 @@
+/* Beige and green theme for Resume, History, and About Me */
+:root {
+  --beige: #efe6d2;
+  --beige-dark: #e0d3b5;
+  --ink: #26311f;
+  --green: #3d5a3a;
+  --muted: #55624a;
+  --font: "Times New Roman", Times, serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--beige);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3rem;
+}
+
+/* ===== Top bar ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  padding-bottom: 0.6rem;
+  margin-bottom: 2.2rem;
+  border-bottom: 1px solid var(--green);
+}
+.topbar .name { font-size: 1.2rem; text-decoration: none; }
+.topbar nav a { margin-left: 1.2rem; color: var(--ink); }
+.topbar nav a:first-child { margin-left: 0; }
+.topbar nav a[aria-current="page"] { font-weight: bold; text-decoration: none; }
+
+a { color: var(--green); }
+a:hover { background: var(--beige-dark); }
+a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+/* ===== Headings ===== */
+h1 { margin: 0 0 0.3rem; font-size: 2.3rem; font-weight: normal; line-height: 1.15; }
+.sub { margin: 0 0 1.5rem; font-style: italic; color: var(--muted); }
+
+h2 {
+  margin: 2.2rem 0 0.9rem;
+  padding-bottom: 0.15rem;
+  font-size: 1.35rem;
+  font-weight: normal;
+  color: var(--green);
+  border-bottom: 1px solid var(--green);
+}
+
+h3 { margin: 0; font-size: 1.2rem; }
+
+/* ===== Resume entries ===== */
+.entry { margin: 0 0 1.3rem; }
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+}
+.entry-title { font-weight: bold; }
+.entry-date { color: var(--muted); }
+.entry-org { margin: 0; font-style: italic; }
+
+ul { margin: 0.4rem 0 0; padding-left: 1.25rem; }
+li { margin-bottom: 0.25rem; }
+
+/* ===== Projects ===== */
+.project { margin: 0 0 2rem; }
+.project-meta { margin: 0.1rem 0 0.7rem; color: var(--muted); font-style: italic; }
+.project p { margin: 0 0 0.6rem; }
+
+/* ===== Blank page note ===== */
+.blank { margin-top: 3rem; color: var(--muted); font-style: italic; }
+
+/* ===== Footer ===== */
+.page-footer {
+  margin-top: 3.5rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--beige-dark);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.page-footer p { margin: 0; }

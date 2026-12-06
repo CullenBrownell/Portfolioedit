@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cullen Brownell | Portfolio</title>
+  <meta name="description" content="Portfolio of Cullen Brownell, Experience Architecture student at Michigan State University." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="home">
+
+    <header class="intro">
+      <h1>Cullen Brownell</h1>
+      <p class="tagline">Welcome to my portfolio</p>
+    </header>
+
+    <nav class="blocks" aria-label="Main pages">
+
+      <a class="block" href="resume.html">
+        <h2 class="block__title">Resume</h2>
+        <p class="block__text">Work, school, and leadership.</p>
+        <span class="block__arrow" aria-hidden="true">Open &rarr;</span>
+      </a>
+
+      <a class="block" href="history.html">
+        <h2 class="block__title">History</h2>
+        <p class="block__text">Projects I've worked on.</p>
+        <span class="block__arrow" aria-hidden="true">Open &rarr;</span>
+      </a>
+
+      <a class="block" href="about.html">
+        <h2 class="block__title">About Me</h2>
+        <p class="block__text">Coming soon.</p>
+        <span class="block__arrow" aria-hidden="true">Open &rarr;</span>
+      </a>
+
+    </nav>
+
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Cullen Brownell</p>
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
